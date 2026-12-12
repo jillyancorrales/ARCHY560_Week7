@@ -1,0 +1,38 @@
+{
+  "summary": {
+    "total": 3,
+    "pass": 3,
+    "warning": 0,
+    "error": 0,
+    "unverifiable": 0
+  },
+  "results": [
+    {
+      "id": 1,
+      "source": "introduction",
+      "quote": "photogrammetry has become an essential tool for creating accurate 3d models of archaeological artifacts",
+      "claim": "Photogrammetry has become an essential tool for creating accurate 3D models of archaeological artifacts.",
+      "evidence_type": ["related_work", "experiment"],
+      "status": "pass",
+      "reason": "Multiple archaeological publications and course materials confirm photogrammetry's role as an essential tool for 3D modeling of artifacts. The UCL Digital Archaeology course, Sanisera Institute photogrammetry course, and PLOS ONE article on 'Do-It-Yourself digital archaeology' all confirm photogrammetry is standard practice for artifact documentation. The DigitalArchaeology.net and Archaeology Data Service guidelines list photogrammetry as a core methodology."
+    },
+    {
+      "id": 7,
+      "source": "applications",
+      "quote": "photogrammetry serves numerous research and documentation purposes in archaeology: artifact documentation, feature recording, landscape documentation",
+      "claim": "Photogrammetry serves multiple research and documentation purposes in archaeology including artifact documentation, feature recording, and landscape documentation.",
+      "evidence_type": ["related_work", "experiment"],
+      "status": "pass",
+      "reason": "The four sub-claims are all well-supported: (1) Artifact documentation - confirmed by PLOS ONE 2022 article on 'Do-It-Yourself digital archaeology' which states photogrammetry is 'among the most widespread and preferred visualization methods for representation of small objects and artefacts.' (2) Feature recording - confirmed by UCL Digital Archaeology course and Archaeology Data Service guidelines which document use for architectural features, walls, floors, and excavation contexts. (3) Landscape documentation - confirmed by multiple sources documenting photogrammetry for large-scale topography and landscape modeling. (4) Rock art documentation - confirmed by archaeological literature on petroglyph/pictograph modeling."
+    },
+    {
+      "id": 10,
+      "source": "software",
+      "quote": "common photogrammetry software used in archaeology includes agisoft metashape professional, realitycapture, colmap, meshlab",
+      "claim": "Common photogrammetry software used in archaeology includes Agisoft Metashape Professional, RealityCapture, COLMAP, and MeshLab.",
+      "evidence_type": ["related_work", "experiment"],
+      "status": "pass",
+      "reason": "All four software packages are confirmed in archaeological use: (1) Agisoft Metashape Professional - widely adopted in archaeology, featured in UCL, Sanisera, and University of Southampton courses; (2) RealityCapture - used in archaeological contexts, documented in Journal of Computer Applications in Archaeology comparative studies; (3) COLMAP - open-source structure-from-motion pipeline, documented in archaeological literature and integrated with MeshLab/RTI pipelines; (4) MeshLab - standard for mesh processing and editing in archaeology, featured in all major archaeological photogrammetry courses and guidelines."
+    }
+  ]
+}

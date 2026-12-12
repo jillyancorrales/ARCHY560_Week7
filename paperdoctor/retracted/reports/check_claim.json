@@ -1,0 +1,132 @@
+{
+  "summary": {
+    "total_claims": 15,
+    "by_evidence_type": {
+      "experiment": 10,
+      "related_work": 3,
+      "theoretical": 2
+    }
+  },
+  "results": [
+    {
+      "id": 1,
+      "source": "abstract",
+      "quote": "multi-layer constructions spanning approximately 20–30 m",
+      "claim": "The study reveals multi-layer constructions spanning approximately 20–30 m depth at Gunung Padang.",
+      "evidence_type": ["experiment"],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "source": "abstract",
+      "quote": "high-resistive anomaly in electric resistivity tomography aligns with a low-velocity anomaly detected in seismic tomography",
+      "claim": "A high-resistive anomaly in ERT aligns with a low-velocity anomaly in seismic tomography at Gunung Padang.",
+      "evidence_type": ["experiment"],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "source": "abstract",
+      "quote": "indicating the existence of hidden cavities or chambers within the site",
+      "claim": "The ERT-Seismic anomaly indicates the existence of hidden cavities or chambers within the Gunung Padang site.",
+      "evidence_type": ["experiment"],
+      "page": 1
+    },
+    {
+      "id": 4,
+      "source": "abstract",
+      "quote": "drilling operations revealed significant water loss, further supporting the presence of underground spaces",
+      "claim": "Drilling operations revealed significant water loss supporting the presence of underground spaces at Gunung Padang.",
+      "evidence_type": ["experiment"],
+      "page": 1
+    },
+    {
+      "id": 5,
+      "source": "abstract",
+      "quote": "Radiocarbon dating of organic soils from the structures uncovered multiple construction stages dating back thousands of years BCE",
+      "claim": "Radiocarbon dating of organic soils from the structures uncovered multiple construction stages dating back thousands of years BCE at Gunung Padang.",
+      "evidence_type": ["experiment"],
+      "page": 1
+    },
+    {
+      "id": 6,
+      "source": "abstract",
+      "quote": "with the initial phase dating to the Palaeolithic era",
+      "claim": "The initial construction phase at Gunung Padang dates to the Palaeolithic era.",
+      "evidence_type": ["experiment"],
+      "page": 1
+    },
+    {
+      "id": 7,
+      "source": "abstract",
+      "quote": "shedding light on the engineering capabilities of ancient civilizations during the Palaeolithic era",
+      "claim": "The findings shed light on the engineering capabilities of ancient civilizations during the Palaeolithic era.",
+      "evidence_type": ["theoretical"],
+      "page": 1
+    },
+    {
+      "id": 8,
+      "source": "abstract",
+      "quote": "interpretation that the site is an ancient pyramid built 9000 or more years ago is incorrect",
+      "claim": "The interpretation that Gunung Padang is an ancient pyramid built 9,000 or more years ago is incorrect.",
+      "evidence_type": ["experiment"],
+      "page": 1
+    },
+    {
+      "id": 9,
+      "source": "abstract",
+      "quote": "radiocarbon dating was applied to soil samples that were not associated with any artifacts or features that could be reliably interpreted as anthropogenic or 'man-made'",
+      "claim": "The radiocarbon dating was applied to soil samples not associated with artifacts or features reliably interpretable as anthropogenic or man-made.",
+      "evidence_type": ["experiment"],
+      "page": 1
+    },
+    {
+      "id": 10,
+      "source": "introduction",
+      "quote": "Gunung Padang is a megalithic site located in West Java, Indonesia",
+      "claim": "Gunung Padang is a megalithic site located in West Java, Indonesia.",
+      "evidence_type": ["related_work"],
+      "page": 1
+    },
+    {
+      "id": 11,
+      "source": "introduction",
+      "quote": "Previous studies have dated the site to approximately 6,000 years ago",
+      "claim": "Previous studies have dated Gunung Padang to approximately 6,000 years ago.",
+      "evidence_type": ["related_work"],
+      "page": 1
+    },
+    {
+      "id": 12,
+      "source": "methods",
+      "quote": "ground penetrating radar (GPR), electrical resistivity tomography (ERT), seismic tomography, trenching, core drilling, and radiocarbon dating",
+      "claim": "The study employed GPR, ERT, seismic tomography, trenching, core drilling, and radiocarbon dating to investigate Gunung Padang.",
+      "evidence_type": ["experiment"],
+      "page": 1
+    },
+    {
+      "id": 13,
+      "source": "discussion",
+      "quote": "the presence of hidden cavities and chambers, as indicated by geophysical anomalies, warrants further investigation",
+      "claim": "The presence of hidden cavities and chambers at Gunung Padang, as indicated by geophysical anomalies, warrants further investigation.",
+      "evidence_type": ["experiment"],
+      "page": 1
+    },
+    {
+      "id": 14,
+      "source": "discussion",
+      "quote": "the earliest phase, dating to the Palaeolithic era, represents the initial human modification of the site",
+      "claim": "The earliest phase at Gunung Padang, dating to the Palaeolithic era, represents the initial human modification of the site.",
+      "evidence_type": ["experiment"],
+      "page": 1
+    },
+    {
+      "id": 15,
+      "source": "conclusion",
+      "quote": "the interpretation that the site is an ancient pyramid built 9000 or more years ago requires careful re-examination",
+      "claim": "The interpretation that Gunung Padang is an ancient pyramid built 9,000 or more years ago requires careful re-examination.",
+      "evidence_type": ["experiment"],
+      "page": 1
+    }
+  ]
+}

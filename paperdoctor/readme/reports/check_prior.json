@@ -1,0 +1,73 @@
+{
+  "summary": {
+    "total": 5,
+    "pass": 4,
+    "warning": 1,
+    "error": 0,
+    "unverifiable": 0
+  },
+  "results": [
+    {
+      "id": 13,
+      "source": "introduction",
+      "quote": "is the first Upper Palaeolithic technocomplex to  spread across most of Europe",
+      "claim": "The Aurignacian is the first Upper Palaeolithic technocomplex to spread across most of Europe.",
+      "evidence_type": [
+        "related_work"
+      ],
+      "page": 1,
+      "status": "pass",
+      "reason": "Widely supported: the Aurignacian (c.43-32 ka) is conventionally regarded as the first Upper Paleolithic technocomplex to spread across most of Europe (Nature Comms 2024: 'first techno-complex related with certainty to Anatomically Modern Humans in Europe'; Encyclopedia of Global Archaeology: 'largely distributed from the Lower Don Valley ... to southern Great Britain and the Ebro River Valley'). Earlier IUP assemblages (Bacho Kiro, c.45 ka) reached Europe first but did not spread continent-wide, so the priority claim holds.",
+      "novelty": "novel"
+    },
+    {
+      "id": 14,
+      "source": "introduction",
+      "quote": "ivory figurines and flutes were found in  well-dated layers",
+      "claim": "Ivory figurines and flutes were found in well-dated layers at Hohle Fels and Geissenklösterle (Higham et al., 2012).",
+      "evidence_type": [
+        "related_work"
+      ],
+      "page": 1,
+      "status": "pass",
+      "reason": "Higham et al. 2012 (J. Hum. Evol. 62:664-676) is titled '...the advent of figurative art and music: The radiocarbon chronology of Geissenklosterle' and supplies the radiocarbon chronology that makes these Swabian layers 'well-dated'; ivory figurines and flutes are indeed from Hohle Fels and Geissenklosterle. Citation supports the claim."
+    },
+    {
+      "id": 15,
+      "source": "introduction",
+      "quote": "female figurine, carved from mammoth  ivory, is at least 35,000 years old",
+      "claim": "The Hohle Fels female figurine is at least 35,000 years old (Conard, 2009).",
+      "evidence_type": [
+        "related_work"
+      ],
+      "page": 1,
+      "status": "pass",
+      "reason": "Conard 2009 (Nature 459:248-252) abstract states verbatim: 'This figurine was produced at least 35,000 calendar years ago, making it one of the oldest known examples of figurative art.' Matches the claim exactly."
+    },
+    {
+      "id": 16,
+      "source": "introduction",
+      "quote": "have been read as  possible notational or information-storage devices",
+      "claim": "Repeated sequences of Aurignacian marks have been read as possible notational or information-storage devices (McPherron et al., 2022).",
+      "evidence_type": [
+        "related_work"
+      ],
+      "page": 1,
+      "status": "warning",
+      "reason": "Misattributed citation. McPherron et al. 2022 (J. Hum. Evol. 164:103071) is 'Machine learning, bootstrapping, null models, and why we are still not 100% sure which bone surface modifications were made by crocodiles' - it concerns bone-surface modification taphonomy and does not discuss notational/information-storage devices. The underlying idea (repeated mark sequences read as notation) is well established, but not by this source.",
+      "suggest": "Reattribute the notational-sequences interpretation to Marshack (1964, 1972) or Bentz & Dutkiewicz (2026, PNAS), rather than McPherron et al. (2022)."
+    },
+    {
+      "id": 17,
+      "source": "introduction",
+      "quote": "their repertoires might differ between regions, as personal ornaments do",
+      "claim": "Personal-ornament repertoires differ between regions (Vanhaeren & d'Errico, 2006), motivating the same expectation for signs.",
+      "evidence_type": [
+        "related_work"
+      ],
+      "page": 1,
+      "status": "pass",
+      "reason": "Vanhaeren & d'Errico 2006 (J. Archaeol. Sci. 33:1105-1128), 'Aurignacian ethno-linguistic geography of Europe revealed by personal ornaments', demonstrates exactly that personal-ornament (bead) repertoires differ between regions across Aurignacian Europe. Supports the claim."
+    }
+  ]
+}

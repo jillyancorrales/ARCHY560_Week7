@@ -1,0 +1,182 @@
+{
+  "summary": {
+    "total_claims": 17,
+    "by_evidence_type": {
+      "experiment": 11,
+      "theoretical": 1,
+      "related_work": 5
+    }
+  },
+  "results": [
+    {
+      "id": 1,
+      "source": "methods",
+      "quote": "records 531 Aurignacian mobile objects from 65 sites in 13  countries",
+      "claim": "SignBase v1.0 records 531 Aurignacian mobile objects from 65 sites in 13 countries.",
+      "evidence_type": [
+        "experiment"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "source": "results",
+      "quote": "The analysed sample contains 108 objects (46 German, 62 French).",
+      "claim": "The analysed sample contains 108 objects (46 German, 62 French).",
+      "evidence_type": [
+        "experiment"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "source": "results",
+      "quote": "The most frequent sign type  is notch in Germany and notch in France.",
+      "claim": "The most frequent sign type is notch in Germany and notch in France.",
+      "evidence_type": [
+        "experiment"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "source": "results",
+      "quote": "The German objects come from 9 sites and the French  objects from 21.",
+      "claim": "The German objects come from 9 sites and the French objects from 21.",
+      "evidence_type": [
+        "experiment"
+      ],
+      "page": 2
+    },
+    {
+      "id": 5,
+      "source": "discussion",
+      "quote": "Vogelherd alone supplies 30% of the German objects",
+      "claim": "Vogelherd alone supplies 30% of the German objects",
+      "evidence_type": [
+        "experiment"
+      ],
+      "page": 5
+    },
+    {
+      "id": 6,
+      "source": "discussion",
+      "quote": "Objects from the same layer are not independent, so sites  rather than objects are the better unit of comparison.",
+      "claim": "Objects from the same layer are not independent, so sites rather than objects are the better unit of comparison.",
+      "evidence_type": [
+        "theoretical"
+      ],
+      "page": 5
+    },
+    {
+      "id": 7,
+      "source": "conclusion",
+      "quote": "Germany and France share their common sign types and differ only in rare ones.",
+      "claim": "Germany and France share their common sign types and differ only in rare ones.",
+      "evidence_type": [
+        "experiment"
+      ],
+      "page": 5
+    },
+    {
+      "id": 8,
+      "source": "conclusion",
+      "quote": "Notches and lines are the two most frequent signs in both countries.",
+      "claim": "Notches and lines are the two most frequent signs in both countries.",
+      "evidence_type": [
+        "experiment"
+      ],
+      "page": 5
+    },
+    {
+      "id": 9,
+      "source": "conclusion",
+      "quote": "Notches appear on 57% of  German objects and 45% of French objects",
+      "claim": "Notches appear on 57% of German objects and 45% of French objects",
+      "evidence_type": [
+        "experiment"
+      ],
+      "page": 5
+    },
+    {
+      "id": 10,
+      "source": "conclusion",
+      "quote": "oblique lines occur on 15% of German objects but 2% of French  ones",
+      "claim": "oblique lines occur on 15% of German objects but 2% of French ones",
+      "evidence_type": [
+        "experiment"
+      ],
+      "page": 5
+    },
+    {
+      "id": 11,
+      "source": "conclusion",
+      "quote": "vulva signs appear only in France, on 8% of French objects",
+      "claim": "vulva signs appear only in France, on 8% of French objects",
+      "evidence_type": [
+        "experiment"
+      ],
+      "page": 5
+    },
+    {
+      "id": 12,
+      "source": "conclusion",
+      "quote": "Three sites (Vogelherd, Hohle  Fels, and Geissenklösterle) supply 80% of the German objects",
+      "claim": "Three sites (Vogelherd, Hohle Fels, and Geissenklösterle) supply 80% of the German objects",
+      "evidence_type": [
+        "experiment"
+      ],
+      "page": 5
+    },
+    {
+      "id": 13,
+      "source": "introduction",
+      "quote": "is the first Upper Palaeolithic technocomplex to  spread across most of Europe",
+      "claim": "The Aurignacian is the first Upper Palaeolithic technocomplex to spread across most of Europe.",
+      "evidence_type": [
+        "related_work"
+      ],
+      "page": 1
+    },
+    {
+      "id": 14,
+      "source": "introduction",
+      "quote": "ivory figurines and flutes were found in  well-dated layers",
+      "claim": "Ivory figurines and flutes were found in well-dated layers at Hohle Fels and Geissenklösterle (Higham et al., 2012).",
+      "evidence_type": [
+        "related_work"
+      ],
+      "page": 1
+    },
+    {
+      "id": 15,
+      "source": "introduction",
+      "quote": "female figurine, carved from mammoth  ivory, is at least 35,000 years old",
+      "claim": "The Hohle Fels female figurine is at least 35,000 years old (Conard, 2009).",
+      "evidence_type": [
+        "related_work"
+      ],
+      "page": 1
+    },
+    {
+      "id": 16,
+      "source": "introduction",
+      "quote": "have been read as  possible notational or information-storage devices",
+      "claim": "Repeated sequences of Aurignacian marks have been read as possible notational or information-storage devices (McPherron et al., 2022).",
+      "evidence_type": [
+        "related_work"
+      ],
+      "page": 1
+    },
+    {
+      "id": 17,
+      "source": "introduction",
+      "quote": "their repertoires might differ between regions, as personal ornaments do",
+      "claim": "Personal-ornament repertoires differ between regions (Vanhaeren & d'Errico, 2006), motivating the same expectation for signs.",
+      "evidence_type": [
+        "related_work"
+      ],
+      "page": 1
+    }
+  ]
+}

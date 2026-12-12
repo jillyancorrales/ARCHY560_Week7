@@ -1,0 +1,23 @@
+{
+  "summary": {
+    "total_issues": 2,
+    "warning_issues": 2,
+    "error_issues": 0
+  },
+  "results": [
+    {
+      "page": 1,
+      "quote": "Hohle Fels and Geissenklösterle,  two caves in the Lone Valley of the Swabian Jura",
+      "status": "warning",
+      "reason": "Inconsistent spelling of the cave name: the body text uses 'Geissenklösterle' (ss) while the reference list uses 'Geißenklösterle' (ß). Standardise on one spelling throughout.",
+      "suggest": "Change 'Geissenklösterle' to 'Geißenklösterle' in the body (or vice versa) so the text and reference match."
+    },
+    {
+      "page": 1,
+      "quote": "is the first Upper Palaeolithic technocomplex to  spread across most of Europe",
+      "status": "warning",
+      "reason": "Uncited priority claim in the Introduction: 'the first Upper Palaeolithic technocomplex to spread across most of Europe' asserts a superlative without a supporting citation.",
+      "suggest": "Add a citation (e.g. Higham et al., 2012) after the claim or soften it to 'one of the first ...'."
+    }
+  ]
+}

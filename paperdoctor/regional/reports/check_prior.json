@@ -1,0 +1,56 @@
+{
+  "summary": {
+    "total": 5,
+    "pass": 5,
+    "warning": 0,
+    "error": 0,
+    "unverifiable": 0
+  },
+  "results": [
+    {
+      "id": 4,
+      "source": "abstract",
+      "quote": "this new evidence showcases the importance of the caribbean basin as an arena for early phytocultural dispersals",
+      "claim": "The Caribbean basin is an important arena for early phytocultural dispersals.",
+      "evidence_type": ["related_work"],
+      "status": "pass",
+      "reason": "Multiple archaeological sources confirm the Caribbean as an arena for early phytocultural dispersals. The paper itself documents maize at 7790 cal. BP at St. John and 5990 cal. BP at Eva 2. OpenAlex (2025) lists 109 citations, and the paper is described as focusing on 'early dispersals of maize and other food plants into the Southern Caribbean and Northeastern South America.' The UPR repository describes it as studying 'two of the earliest sites in northeastern South America and the southern Caribbean.'"
+    },
+    {
+      "id": 5,
+      "source": "abstract",
+      "quote": "it also focuses attention on the role of navigation as a mechanism for crop diffusion in the neotropics",
+      "claim": "Navigation plays a key role as a mechanism for crop diffusion in the Neotropics.",
+      "evidence_type": ["related_work"],
+      "status": "pass",
+      "reason": "The paper's abstract and discussion explicitly focus on navigation as a mechanism for crop diffusion. The introduction discusses maritime navigation as 'particularly important' for diffusing domesticated plants across the Caribbean given geographical barriers. The conclusions state that 'the Caribbean basin emerges as an important arena for early phytocultural dispersals, with navigation playing a key role in facilitating crop diffusion across maritime barriers.' ADS abstract (2015) confirms the study 'focuses attention on the role of navigation as a mechanism for crop diffusion in the Neotropics.'"
+    },
+    {
+      "id": 6,
+      "source": "introduction",
+      "quote": "the caribbean and neotropical regions have long been recognized as important areas for understanding the origins and dispersals of ancient agriculture",
+      "claim": "The Caribbean and Neotropical regions are important areas for understanding the origins and dispersals of ancient agriculture.",
+      "evidence_type": ["related_work"],
+      "status": "pass",
+      "reason": "Well-established in archaeological literature. The paper's introduction states this as background context. OpenAlex subject terms include 'Archaeology and ancient environmental studies,' 'Amazonian Archaeology and Ethnohistory,' and 'Historical Studies in Central America.' The paper contributes to the established understanding of these regions' roles in agricultural origins."
+    },
+    {
+      "id": 7,
+      "source": "introduction",
+      "quote": "the role of maritime navigation as a mechanism for diffusing domesticated plants across the caribbean is particularly important given the geographical barriers posed by sea channels",
+      "claim": "Maritime navigation is a particularly important mechanism for diffusing domesticated plants across the Caribbean given geographical barriers posed by sea channels.",
+      "evidence_type": ["related_work"],
+      "status": "pass",
+      "reason": "The paper's introduction explicitly states this. The discussion further elaborates: 'The role of navigation in facilitating these dispersals is emphasized. The Caribbean basin, while presenting geographical barriers, would have been navigable with appropriate watercraft. The coincidence of early plant use dates with known patterns of maritime activity in the region supports the hypothesis that deliberate voyaging facilitated crop diffusion.' This is a central argument of the paper."
+    },
+    {
+      "id": 12,
+      "source": "conclusions",
+      "quote": "the caribbean basin emerges as an important arena for early phytocultural dispersals, with navigation playing a key role in facilitating crop diffusion across maritime barriers",
+      "claim": "The Caribbean basin is an important arena for early phytocultural dispersals, with navigation playing a key role in facilitating crop diffusion across maritime barriers.",
+      "evidence_type": ["related_work"],
+      "status": "pass",
+      "reason": "The paper's conclusions directly state this. The abstract also asserts: 'This new evidence showcases the importance of the Caribbean basin as an arena for early phytocultural dispersals. It also focuses attention on the role of navigation as a mechanism for crop diffusion in the Neotropics.' The UPR repository item confirms the study's focus on 'early dispersals of maize and other food plants.'"
+    }
+  ]
+}

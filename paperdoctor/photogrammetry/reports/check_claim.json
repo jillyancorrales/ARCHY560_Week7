@@ -1,0 +1,99 @@
+{
+  "summary": {
+    "total_claims": 11,
+    "by_evidence_type": {
+      "experiment": 8,
+      "related_work": 3
+    }
+  },
+  "results": [
+    {
+      "id": 1,
+      "source": "introduction",
+      "quote": "photogrammetry has become an essential tool for creating accurate 3d models of archaeological artifacts",
+      "claim": "Photogrammetry has become an essential tool for creating accurate 3D models of archaeological artifacts.",
+      "evidence_type": ["related_work", "experiment"],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "source": "introduction",
+      "quote": "image overlap: photos must have sufficient overlap (typically 60-80% forward and 30-50% side overlap)",
+      "claim": "Photogrammetry requires sufficient image overlap (typically 60-80% forward and 30-50% side overlap) for successful 3D reconstruction.",
+      "evidence_type": ["experiment"],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "source": "principles",
+      "quote": "triangulation: by capturing multiple overlapping photographs...reconstruct the 3d geometry",
+      "claim": "The fundamental principle of photogrammetry is triangulation using multiple overlapping photographs to reconstruct 3D geometry.",
+      "evidence_type": ["experiment"],
+      "page": 1
+    },
+    {
+      "id": 4,
+      "source": "workflow",
+      "quote": "step 1: image acquisition - plan the photo shoot based on the subject size, shape, and desired detail level",
+      "claim": "Planning the photo shoot based on subject size, shape, and desired detail level is the first step in the photogrammetry workflow.",
+      "evidence_type": ["experiment"],
+      "page": 1
+    },
+    {
+      "id": 5,
+      "source": "workflow",
+      "quote": "step 2: image processing - import photos into photogrammetry software and align images using automatic feature matching",
+      "claim": "Importing photos into photogrammetry software and aligning images using automatic feature matching is the second step in the workflow.",
+      "evidence_type": ["experiment"],
+      "page": 1
+    },
+    {
+      "id": 6,
+      "source": "workflow",
+      "quote": "step 3: quality assurance and output - verify model accuracy using scale bars or known measurements",
+      "claim": "Verifying model accuracy using scale bars or known measurements is the final step in the photogrammetry workflow.",
+      "evidence_type": ["experiment"],
+      "page": 1
+    },
+    {
+      "id": 7,
+      "source": "applications",
+      "quote": "photogrammetry serves numerous research and documentation purposes in archaeology: artifact documentation, feature recording, landscape documentation",
+      "claim": "Photogrammetry serves multiple research and documentation purposes in archaeology including artifact documentation, feature recording, and landscape documentation.",
+      "evidence_type": ["related_work", "experiment"],
+      "page": 1
+    },
+    {
+      "id": 8,
+      "source": "applications",
+      "quote": "artifact documentation: high-resolution 3d models of ceramics, tools, weapons, and other portable finds",
+      "claim": "High-resolution 3D models of ceramics, tools, weapons, and other portable archaeological finds can be produced through photogrammetry.",
+      "evidence_type": ["experiment"],
+      "page": 1
+    },
+    {
+      "id": 9,
+      "source": "accuracy",
+      "quote": "achieving archaeologically meaningful accuracy requires attention to image quality, control points, software parameters, and post-processing",
+      "claim": "Achieving archaeologically meaningful accuracy in photogrammetric models requires attention to image quality, control points, software parameters, and post-processing.",
+      "evidence_type": ["experiment"],
+      "page": 1
+    },
+    {
+      "id": 10,
+      "source": "software",
+      "quote": "common photogrammetry software used in archaeology includes agisoft metashape professional, realitycapture, colmap, meshlab",
+      "claim": "Common photogrammetry software used in archaeology includes Agisoft Metashape Professional, RealityCapture, COLMAP, and MeshLab.",
+      "evidence_type": ["related_work", "experiment"],
+      "page": 1
+    },
+    {
+      "id": 11,
+      "source": "best practices",
+      "quote": "always include a scale reference when metric accuracy is needed; capture images under consistent lighting; take overlapping photos from multiple perspectives",
+      "claim": "Best practices for archaeological photogrammetry include including scale references, consistent lighting, and adequate image overlap from multiple perspectives.",
+      "evidence_type": ["experiment"],
+      "page": 1
+    }
+  ]
+}

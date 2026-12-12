@@ -1,0 +1,60 @@
+{
+  "summary": {
+    "total": 6,
+    "pass": 5,
+    "warning": 1,
+    "error": 0
+  },
+  "results": [
+    {
+      "id": "ref-001",
+      "year": "2020",
+      "raw_text": "Bentz, C., Dutkiewicz, E., Russo, G., & Lee, S. (2020). SignBase main data file [Data set]. figshare.  https://doi.org/10.6084/m9.figshare.12000018.v1",
+      "status": "pass",
+      "reason": "figshare API confirms DOI 10.6084/m9.figshare.12000018.v1 = 'SignBase Main Data File' (2020), authors Bentz, Dutkiewicz, Russo, Lee in matching order; contains signBase_Version1.0.csv (file id 24118688), the exact file the report downloads.",
+      "page": 5
+    },
+    {
+      "id": "ref-002",
+      "year": "2009",
+      "raw_text": "Conard, N. J. (2009). A female figurine from the basal Aurignacian of Hohle Fels Cave in south­ western Germany. Science, 459(7244), 248–252.",
+      "status": "warning",
+      "reason": "Title, authors, year, volume (459), issue (7244) and pages (248-252) all match, but the venue is Nature, not Science (doi:10.1038/nature07995).",
+      "page": 5,
+      "quote": "https://pubmed.ncbi.nlm.nih.gov/19444215\n\nConard, N. J. (2009). A female figurine from the basal Aurignacian of Hohle Fels Cave in south­ western Germany. Science, 459(7244), 248–252.",
+      "suggest": "Change the journal name from 'Science' to 'Nature'."
+    },
+    {
+      "id": "ref-003",
+      "year": "2020",
+      "raw_text": "Dutkiewicz, E., Russo, G., Lee, S., & Bentz, C. (2020). SignBase, a collection of geometric signs  on mobile objects in the Paleolithic. Scientific Data, 7, 364. https://doi.org/10.1038/s41597-020- 00704-x",
+      "status": "pass",
+      "reason": "Matches Dutkiewicz et al. 2020, Scientific Data 7, article 364, doi:10.1038/s41597-020-00704-x; authors, title, journal, volume and article number all confirmed.",
+      "page": 5
+    },
+    {
+      "id": "ref-004",
+      "year": "2012",
+      "raw_text": "Higham, T., Basell, L., Jacobi, R., Wood, R., Bronk Ramsey, C., & Conard, N. J. (2012). Testing  models for the beginnings of the Aurignacian and the advent of figurative art and music: The  radiocarbon chronology of Geißenklösterle. Journal of Human Evolution, 62(6), 664–676.",
+      "status": "pass",
+      "reason": "Matches Higham et al. 2012, Journal of Human Evolution 62(6), 664-676, doi:10.1016/j.jhevol.2012.03.003; title, all six authors, journal, volume, issue and pages confirmed.",
+      "page": 5
+    },
+    {
+      "id": "ref-005",
+      "year": "2022",
+      "raw_text": "McPherron, S. P., Archer, W., Otárola-Castillo, E. R., Torquato, M. G., & Keevil, T. L. (2022). Machine  learning, bootstrapping, null models, and why we are still not 100% sure which bone surface  modifications were made by crocodiles. Journal of Human Evolution, 164, 103071.",
+      "status": "pass",
+      "reason": "Matches McPherron et al. 2022, Journal of Human Evolution 164, article 103071, doi:10.1016/j.jhevol.2021.103071; all five authors, title, journal, volume and article number confirmed.",
+      "page": 5
+    },
+    {
+      "id": "ref-006",
+      "year": "2006",
+      "raw_text": "Vanhaeren, M., & d’Errico, F. (2006). Aurignacian ethno-linguistic geography of Europe revealed  by personal ornaments. Journal of Archaeological Science, 33(8), 1105–1128.",
+      "status": "pass",
+      "reason": "Matches Vanhaeren & d'Errico 2006, Journal of Archaeological Science 33(8), 1105-1128, doi:10.1016/j.jas.2005.11.017; title, authors, journal, volume, issue and pages confirmed.",
+      "page": 5
+    }
+  ]
+}

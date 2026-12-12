@@ -1,0 +1,29 @@
+{
+  "summary": {
+    "total": 2,
+    "pass": 2,
+    "warning": 0,
+    "error": 0,
+    "unverifiable": 0
+  },
+  "results": [
+    {
+      "id": 10,
+      "source": "introduction",
+      "quote": "Gunung Padang is a megalithic site located in West Java, Indonesia",
+      "claim": "Gunung Padang is a megalithic site located in West Java, Indonesia.",
+      "evidence_type": ["related_work"],
+      "status": "pass",
+      "reason": "Multiple sources confirm Gunung Padang is a megalithic site in West Java, Indonesia. CulturalHeritageOnline (2026) identifies the site's location as Karyamukti, West Java, Indonesia. Wikipedia (2009) confirms Gunung Padang is an archaeological site located in Karyamukti, West Java, Indonesia. The site has been known since Dutch colonial surveys of 1891."
+    },
+    {
+      "id": 11,
+      "source": "introduction",
+      "quote": "Previous studies have dated the site to approximately 6,000 years ago",
+      "claim": "Previous studies have dated Gunung Padang to approximately 6,000 years ago.",
+      "evidence_type": ["related_work"],
+      "status": "pass",
+      "reason": "Multiple archaeological sources confirm previous studies dated Gunung Padang to approximately 6,000 years ago (Neolithic/Bronze Age). CulturalHeritageOnline (2026) states surface date as c. 2500–500 BC (West Javanese late Neolithic/Bronze Age; broadly accepted). Wikipedia notes conventional archaeological placement within Bronze Age ca. 2500-1500 BC. The retracted paper's abstract also references construction stages 'dating back thousands of years BCE, with the initial phase dating to the Palaeolithic era.' The Artnet article (2024) notes 'most previous estimates have dated the Gunung Padang settlement closer to 6,000 years old.'"
+    }
+  ]
+}

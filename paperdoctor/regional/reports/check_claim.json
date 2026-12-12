@@ -1,0 +1,107 @@
+{
+  "summary": {
+    "total_claims": 12,
+    "by_evidence_type": {
+      "experiment": 10,
+      "related_work": 2
+    }
+  },
+  "results": [
+    {
+      "id": 1,
+      "source": "abstract",
+      "quote": "grindstones from Eva 2 and St. John were subjected to starch grain analysis",
+      "claim": "Grindstones from Eva 2 and St. John were subjected to starch grain analysis.",
+      "evidence_type": ["experiment"],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "source": "abstract",
+      "quote": "results revealed that these stone artifacts were utilized to process a variety of cultivars such as maize, sweet potato, chili pepper, achira, legumes, and yams",
+      "claim": "Stone artifacts at Eva 2 and St. John were utilized to process a variety of cultivars including maize, sweet potato, chili pepper, achira, legumes, and yams.",
+      "evidence_type": ["experiment"],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "source": "abstract",
+      "quote": "radiocarbon dates indicate that the use of plants identified at these two sites were much older than previously considered, going back to at least 7790 cal. BP at St. John and 5990 cal. BP at Eva 2",
+      "claim": "Radiocarbon dates indicate that plant use at Eva 2 and St. John dates back to at least 5990 cal. BP and 7790 cal. BP respectively, much older than previously considered.",
+      "evidence_type": ["experiment"],
+      "page": 1
+    },
+    {
+      "id": 4,
+      "source": "abstract",
+      "quote": "this new evidence showcases the importance of the Caribbean basin as an arena for early phytocultural dispersals",
+      "claim": "The Caribbean basin is an important arena for early phytocultural dispersals.",
+      "evidence_type": ["experiment", "related_work"],
+      "page": 1
+    },
+    {
+      "id": 5,
+      "source": "abstract",
+      "quote": "it also focuses attention on the role of navigation as a mechanism for crop diffusion in the Neotropics",
+      "claim": "Navigation plays a key role as a mechanism for crop diffusion in the Neotropics.",
+      "evidence_type": ["experiment", "related_work"],
+      "page": 1
+    },
+    {
+      "id": 6,
+      "source": "introduction",
+      "quote": "the caribbean and neotropical regions have long been recognized as important areas for understanding the origins and dispersals of ancient agriculture",
+      "claim": "The Caribbean and Neotropical regions are important areas for understanding the origins and dispersals of ancient agriculture.",
+      "evidence_type": ["related_work"],
+      "page": 1
+    },
+    {
+      "id": 7,
+      "source": "introduction",
+      "quote": "the role of maritime navigation as a mechanism for diffusing domesticated plants across the caribbean is particularly important given the geographical barriers posed by sea channels",
+      "claim": "Maritime navigation is a particularly important mechanism for diffusing domesticated plants across the Caribbean given geographical barriers posed by sea channels.",
+      "evidence_type": ["related_work"],
+      "page": 1
+    },
+    {
+      "id": 8,
+      "source": "methods",
+      "quote": "starch grain analysis was performed on grindstones from both sites using standard protocols",
+      "claim": "Starch grain analysis was performed on grindstones from Eva 2 and St. John using standard protocols.",
+      "evidence_type": ["experiment"],
+      "page": 1
+    },
+    {
+      "id": 9,
+      "source": "results",
+      "quote": "starch grain analysis from grindstones at eva 2 and st. john revealed consistent evidence of plant processing",
+      "claim": "Starch grain analysis from grindstones at Eva 2 and St. John revealed consistent evidence of plant processing.",
+      "evidence_type": ["experiment"],
+      "page": 1
+    },
+    {
+      "id": 10,
+      "source": "results",
+      "quote": "at both sites, starch grains of maize were identified, along with sweet potato, chili pepper, achira, legumes, and yams, coupled with wild resources most notably marunguey",
+      "claim": "Starch grains of maize, sweet potato, chili pepper, achira, legumes, and yams (with wild resource marunguey) were identified at both Eva 2 and St. John.",
+      "evidence_type": ["experiment"],
+      "page": 1
+    },
+    {
+      "id": 11,
+      "source": "discussion",
+      "quote": "the pattern of multiple crop species found at both sites suggests that early caribbean occupants were not relying on a single crop but rather maintaining diverse subsistence strategies",
+      "claim": "Early Caribbean occupants maintained diverse subsistence strategies involving multiple crop species rather than relying on a single crop.",
+      "evidence_type": ["experiment"],
+      "page": 1
+    },
+    {
+      "id": 12,
+      "source": "conclusions",
+      "quote": "the caribbean basin emerges as an important arena for early phytocultural dispersals, with navigation playing a key role in facilitating crop diffusion across maritime barriers",
+      "claim": "The Caribbean basin is an important arena for early phytocultural dispersals, with navigation playing a key role in facilitating crop diffusion across maritime barriers.",
+      "evidence_type": ["experiment", "related_work"],
+      "page": 1
+    }
+  ]
+}
